@@ -25,6 +25,17 @@
 ![](https://i.gyazo.com/c278aaf35cf6911c41d6c37f20219673.png)
 ![](https://i.gyazo.com/b08bc3108c4d492fbd3cfd32761318df.png)
 ![](https://i.gyazo.com/027af789e977195695e0459ebc0368a6.png)
+
+![](http://i.imgur.com/PRpNyF0.png)
+
+![](http://i.imgur.com/PLNzULo.png)
+
+![](http://i.imgur.com/cHTzppz.png)
+
+![](http://i.imgur.com/1yEFamM.png)
+
+
+
 ![](http://i.imgur.com/9JKsx4B.png)
 
 ![](http://i.imgur.com/ZDzsG6e.png)
@@ -38,11 +49,5 @@
 ![](https://i.gyazo.com/099e9ab999902badd98182313c0e35ca.png)
 ![](https://i.gyazo.com/5a1ecda09d218e75d5c5d07bfd9e1578.png)
 ![](https://i.gyazo.com/8c76b0d9037cf0112f5dab714b23f209.png)
-![](http://i.imgur.com/PRpNyF0.png)
 
-![](http://i.imgur.com/PLNzULo.png)
-
-![](http://i.imgur.com/cHTzppz.png)
-
-![](http://i.imgur.com/1yEFamM.png)
 
