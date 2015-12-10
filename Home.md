@@ -15,14 +15,6 @@
 
 ![](http://i.imgur.com/04XBsgW.png)
 
-![](http://i.imgur.com/zhA3kUM.png)
-
-![](http://i.imgur.com/9JKsx4B.png)
-
-![](http://i.imgur.com/ZDzsG6e.png)
-
-![](http://i.imgur.com/QAQLpwH.png)
-
 ![](http://i.imgur.com/5AwzkRM.png)
 
 ![](http://i.imgur.com/Mw4YVDq.png)
