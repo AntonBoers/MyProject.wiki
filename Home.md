@@ -25,14 +25,13 @@ Tryk på den orrange knap for at installere Eclipse
 ![](http://i.imgur.com/tsOMN7w.png)
 
 ![](http://i.imgur.com/HTfZhRd.png)
-![](http://i.imgur.com/mMZ4aYq.png)
 Eclipse er nu færdig med at installere! Tryk på Launch for at åbne Eclipse
+![](http://i.imgur.com/mMZ4aYq.png)
 
 
-
-![](http://i.imgur.com/dmYOOQQ.png)
 Eclipse vil vise sit start ikon og derefter spørge dig hvor dit "workspace" skal ligge
 Dit workspace er stedet hvor alle dine projekter i Eclipse kommer hen.
+![](http://i.imgur.com/dmYOOQQ.png)
 
 Vælg dit workspace eller behold der hvor Eclipse har sat det og tryk OK
 ![](http://i.imgur.com/04XBsgW.png)
