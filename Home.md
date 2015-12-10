@@ -17,10 +17,14 @@
 
 ![](http://i.imgur.com/5AwzkRM.png)
 
-![](http://i.imgur.com/Mw4YVDq.png)
 
 ![](http://i.imgur.com/G7WOZ1Q.png)
-
+![](http://i.imgur.com/Mw4YVDq.png)
+![](https://i.gyazo.com/82e8547aced22174157bbd4a01665b0b.png)
+![](https://i.gyazo.com/88fe9c6fda080a0c57e95edc972f27b1.png)
+![](https://i.gyazo.com/c278aaf35cf6911c41d6c37f20219673.png)
+![](https://i.gyazo.com/b08bc3108c4d492fbd3cfd32761318df.png)
+![](https://i.gyazo.com/027af789e977195695e0459ebc0368a6.png)
 ![](http://i.imgur.com/9JKsx4B.png)
 
 ![](http://i.imgur.com/ZDzsG6e.png)
