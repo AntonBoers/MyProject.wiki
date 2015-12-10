@@ -4,14 +4,11 @@
 ![](http://i.imgur.com/yMNc30N.png)
 ![](http://i.imgur.com/dLqyadp.png)
 
-
+![](http://i.imgur.com/LLe9KGz.png)
+![](http://i.imgur.com/tsOMN7w.png)
 ![](http://i.imgur.com/HTfZhRd.png)
-
 ![](http://i.imgur.com/mMZ4aYq.png)
 
-![](http://i.imgur.com/LLe9KGz.png)
-
-![](http://i.imgur.com/tsOMN7w.png)
 
 
 ![](http://i.imgur.com/dmYOOQQ.png)
