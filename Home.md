@@ -30,7 +30,9 @@
 ![](http://i.imgur.com/CMFJaSZ.png)
 
 ![](http://i.imgur.com/aRaAX5U.png)
-
+![](https://gyazo.com/099e9ab999902badd98182313c0e35ca)
+![](https://gyazo.com/5a1ecda09d218e75d5c5d07bfd9e1578)
+![](https://gyazo.com/8c76b0d9037cf0112f5dab714b23f209)
 ![](http://i.imgur.com/PRpNyF0.png)
 
 ![](http://i.imgur.com/PLNzULo.png)
