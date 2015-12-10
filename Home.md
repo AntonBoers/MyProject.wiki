@@ -2,6 +2,9 @@
 ![](http://i.imgur.com/3qR0HS2.png)
 ![](http://i.imgur.com/8VhoIcg.png)
 ![](http://i.imgur.com/yMNc30N.png)
+![](http://i.imgur.com/dmYOOQQ.png)
+![](http://i.imgur.com/04XBsgW.png)
+![](http://i.imgur.com/zhA3kUM.png)
 ![](http://i.imgur.com/9JKsx4B.png)
 ![](http://i.imgur.com/ZDzsG6e.png)
 ![](http://i.imgur.com/QAQLpwH.png)
@@ -21,6 +24,4 @@
 ![](http://i.imgur.com/PLNzULo.png)
 ![](http://i.imgur.com/cHTzppz.png)
 ![](http://i.imgur.com/1yEFamM.png)
-![](http://i.imgur.com/04XBsgW.png)
-![](http://i.imgur.com/dmYOOQQ.png)
-![](http://i.imgur.com/zhA3kUM.png)
+
