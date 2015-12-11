@@ -40,52 +40,53 @@ Vælg dit workspace eller behold der hvor Eclipse har sat det og tryk OK
 Når du har åbnet Eclipse, så gå op øvers og hover din mus over 'Help' og tryk på Install New Software
 ![](http://i.imgur.com/5AwzkRM.png)
 Et popup vindue komemr nu op med titlen "Avaible Software. Tryk på den øverste "Add.." knap
+
+![](http://i.imgur.com/G7WOZ1Q.png)
 Et nyt lille popup vindue popper op som spørger efter et navn og URL.
 Under navn skriv "Android SDK"
 Under lokation skriv: "https://dl-ssl.google.com/android/eclipse/" - dette henviser til det sted,
 hvor Eclipse vil downloade de nødvendige filer til Android Development
 Tryk OK når du har udfyldt felterne
-![](http://i.imgur.com/G7WOZ1Q.png)
+
+![](http://i.imgur.com/Mw4YVDq.png)
 Et nyt punk ved navn 'Developer Tools' er nu kommet frem. Sæt et check ved boxen til venstre for
 Developer tools og tryk derefter Next allerenederst i vinduet.
 
-![](http://i.imgur.com/Mw4YVDq.png)
-Eclipse vil nu installere de nødvendige filer.
 ![](https://i.gyazo.com/82e8547aced22174157bbd4a01665b0b.png)
+Eclipse vil nu installere de nødvendige filer.
+![](https://i.gyazo.com/88fe9c6fda080a0c57e95edc972f27b1.png)
 Når Eclipse er færdig med at installere de nødvendige filer vil den vise dig Terms of the license Agreement
 Sæt et check i I accept og tryk Finish
-![](https://i.gyazo.com/88fe9c6fda080a0c57e95edc972f27b1.png)
-Den vil nu installere det hele færdigt
+
 ![](https://i.gyazo.com/c278aaf35cf6911c41d6c37f20219673.png)
+Den vil nu installere det hele færdigt
+![](https://i.gyazo.com/b08bc3108c4d492fbd3cfd32761318df.png)
 Eclipse er færdig med at installere det hele og har brug for at blive genstartet
 for at ændringer kan tage effekt. Tryk Yes og Eclipse vil genstarte af sig selv
-![](https://i.gyazo.com/b08bc3108c4d492fbd3cfd32761318df.png)
+![](https://i.gyazo.com/027af789e977195695e0459ebc0368a6.png)
 Når Eclipse har startet fuldt op igen, så kig oppe i Venstre hjørne efter File. efter en lille
 grøn alien og en hvid pil ikon. Tryk på dette ikon.
-![](https://i.gyazo.com/027af789e977195695e0459ebc0368a6.png)
+![](http://i.imgur.com/PRpNyF0.png)
 Nu vil Android SDK Manager komme frem, som vi skal bruge til at installere de nyeste android
 versioner og tools som vi skal bruge. 
-![](http://i.imgur.com/PRpNyF0.png)
-Select Tools, Tools(Preview Channel), og skroll ned og select også Extras.
 ![](http://i.imgur.com/PLNzULo.png)
-Tryk derefter Install X packages.
+Select Tools, Tools(Preview Channel), og skroll ned og select også Extras.
 ![](http://i.imgur.com/cHTzppz.png)
+Tryk derefter Install X packages.
+![](http://i.imgur.com/1yEFamM.png)
 Eclipse vil nu installere dem for dig. Når den er færdig med at installere kan du lukke
 vinduet ned.
-![](http://i.imgur.com/1yEFamM.png)
-
+![](http://i.imgur.com/9JKsx4B.png)
 Gå hen på File og så derefter Other..
 
-
-![](http://i.imgur.com/9JKsx4B.png)
+![](http://i.imgur.com/ZDzsG6e.png)
 En Select Wizard vil komme frem som vil spørge dig hvad type fil du vil lave.
 I vore tilfælde er det Android Application Project. Tryk på Android Application Project
 og derefter tryk på Next
-![](http://i.imgur.com/ZDzsG6e.png)
-
+![](http://i.imgur.com/WX12bxW.png)
 Nu vil vinduet ændre sig til indstillinger i vores Android Application Project.
 Default indstillinger på denne side behøver du ikke at ændre, så du skal trykke Next
-![](http://i.imgur.com/WX12bxW.png)
+![](http://i.imgur.com/CMFJaSZ.png)
 På denne side skal du skrive dit apps navn. I dette eksempel hedder den testApp
 Under Project Name skal du navnet på dit projekt. I dette eksempel hedder projektet ProjektTestApp
 I Package name skal du skrive noget man bedst kan beskrive som en nøgle. Den hedder det samme konstant
@@ -100,16 +101,13 @@ Dette kan du bar lade være som det er, det behøver du ikke at ændre. Alt det 
 ikke at ændre. 
 
 Tryk derefter Next. 
-![](http://i.imgur.com/CMFJaSZ.png)
+![](https://i.gyazo.com/71674fd3f37b38538a060e3e35907042.png)
 På denne side skal du bare trykke Next. Den vil give din app et android alien ikon
 Tryk Next
-![](https://i.gyazo.com/71674fd3f37b38538a060e3e35907042.png)
+![](https://i.gyazo.com/099e9ab999902badd98182313c0e35ca.png)
 Denne side er hvordan den første skærm/side i din app skal se ud. du kan vælge imellem forskellige udseender,
 men i dette eksempel vælger vi Blank Activity som var valgt til at starte med og trykker Next
-![](https://i.gyazo.com/099e9ab999902badd98182313c0e35ca.png)
-Her kan du vælge hvad filen som styrer appens side/skærm skal hedde. Det er bedst bare at lade 
+![](https://i.gyazo.com/5a1ecda09d218e75d5c5d07bfd9e1578.png)Her kan du vælge hvad filen som styrer appens side/skærm skal hedde. Det er bedst bare at lade 
 være med at ændre det og trykke Next
-![](https://i.gyazo.com/5a1ecda09d218e75d5c5d07bfd9e1578.png)
-Tryk Finish.
 ![](https://i.gyazo.com/8c76b0d9037cf0112f5dab714b23f209.png)
-
+Tryk Finish.
