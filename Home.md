@@ -33,12 +33,13 @@ Eclipse vil vise sit start ikon og derefter spørge dig hvor dit "workspace" ska
 Dit workspace er stedet hvor alle dine projekter i Eclipse kommer hen.
 ![](http://i.imgur.com/dmYOOQQ.png)
 
-Vælg dit workspace eller behold der hvor Eclipse har sat det og tryk OK
+
 ![](http://i.imgur.com/04XBsgW.png)
-Når du har åbnet Eclipse, så gå op øvers og hover din mus over 'Help' og tryk på Install New Software
+Vælg dit workspace eller behold der hvor Eclipse har sat det og tryk OK
 ![](https://i.gyazo.com/f75ba50804e81f421c798c15449ccf0f.png)
-Et popup vindue komemr nu op med titlen "Avaible Software. Tryk på den øverste "Add.." knap
+Når du har åbnet Eclipse, så gå op øvers og hover din mus over 'Help' og tryk på Install New Software
 ![](http://i.imgur.com/5AwzkRM.png)
+Et popup vindue komemr nu op med titlen "Avaible Software. Tryk på den øverste "Add.." knap
 Et nyt lille popup vindue popper op som spørger efter et navn og URL.
 Under navn skriv "Android SDK"
 Under lokation skriv: "https://dl-ssl.google.com/android/eclipse/" - dette henviser til det sted,
