@@ -1,7 +1,6 @@
-****Det første du gør når du skal sætte starte med at programmere en Android App er, at installere ****
-****Eclipse.****
+Det første du gør når du skal sætte starte med at programmere en Android App er, at installere Eclipse.
 
-****Gå ind på Eclipse hjemmeside: https://eclipse.org/home/index.php****
+Gå ind på Eclipse hjemmeside: https://eclipse.org/home/index.php
 ![](http://i.imgur.com/B5NBf8D.png)
 Tryk på den store orange knap oppe i højre hjørne, hvor der står "Download"
 
