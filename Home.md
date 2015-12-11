@@ -106,7 +106,9 @@ Tryk Next
 ![](https://i.gyazo.com/099e9ab999902badd98182313c0e35ca.png)
 Denne side er hvordan den første skærm/side i din app skal se ud. du kan vælge imellem forskellige udseender,
 men i dette eksempel vælger vi Blank Activity som var valgt til at starte med og trykker Next
-![](https://i.gyazo.com/5a1ecda09d218e75d5c5d07bfd9e1578.png)Her kan du vælge hvad filen som styrer appens side/skærm skal hedde. Det er bedst bare at lade 
+![](https://i.gyazo.com/5a1ecda09d218e75d5c5d07bfd9e1578.png)Her kan du vælge hvad filen som styrer appen's side/skærm skal hedde. Det er bedst bare at lade 
 være med at ændre det og trykke Next
 ![](https://i.gyazo.com/8c76b0d9037cf0112f5dab714b23f209.png)
 Tryk Finish.
+
+Du har nu fået lavet dit første android projekt
